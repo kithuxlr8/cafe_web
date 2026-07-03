@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Bliss Cafe - Premium Coffee in Batticaloa</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>☕ Brew Bliss Cafe</h1>
+                </div>
+                <nav class="nav-main">
+                    <ul class="nav-list" id="navList">
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#menu" class="nav-link">Menu</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="language-switcher" id="languageSwitcher">
+                    <button class="lang-btn active" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="ta">TA</button>
+                    <button class="lang-btn" data-lang="si">SI</button>
+                </div>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 id="heroTitle">Welcome to Brew Bliss Cafe</h2>
+            <p id="heroSubtitle">Experience Premium Coffee in the Heart of Batticaloa</p>
+            <button class="btn btn-primary" id="heroBtn">Explore Our Menu</button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 id="aboutTitle">About Us</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p id="aboutDesc1">Welcome to Brew Bliss Cafe, your favorite destination for premium coffee and pastries in Batticaloa.</p>
+                    <p id="aboutDesc2">We pride ourselves on serving freshly brewed, ethically sourced coffee that brings joy to every cup.</p>
+                    <div class="cafe-info">
+                        <div class="info-item">
+                            <h3 id="locationLabel">Location</h3>
+                            <p id="locationValue">Batticaloa, Sri Lanka</p>
+                        </div>
+                        <div class="info-item">
+                            <h3 id="hoursLabel">Hours</h3>
+                            <p id="hoursValue">Mon-Sun: 7:00 AM - 7:00 PM</p>
+                        </div>
+                        <div class="info-item">
+                            <h3 id="phoneLabel">Phone</h3>
+                            <p id="phoneValue">+94 (0) 67 222 2222</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1551632786-de41ec16a01d?w=500&h=400&fit=crop" alt="Coffee shop interior">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="section menu">
+        <div class="container">
+            <h2 id="menuTitle">Our Menu</h2>
+            <p id="menuSubtitle">Handcrafted beverages made with love and premium beans</p>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically inserted here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact">
+        <div class="container">
+            <h2 id="contactTitle">Get In Touch</h2>
+            <p id="contactSubtitle">Send us a message and we'll respond as soon as possible</p>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name" id="nameLabel">Your Name</label>
+                    <input type="text" id="name" name="name" required placeholder="">
+                </div>
+                <div class="form-group">
+                    <label for="email" id="emailLabel">Email Address</label>
+                    <input type="email" id="email" name="email" required placeholder="">
+                </div>
+                <div class="form-group">
+                    <label for="message" id="messageLabel">Message</label>
+                    <textarea id="message" name="message" rows="5" required placeholder=""></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="submitBtn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Brew Bliss Cafe</h3>
+                    <p id="footerAbout">Premium coffee experience in Batticaloa</p>
+                </div>
+                <div class="footer-section">
+                    <h3 id="followLabel">Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Facebook</a>
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 id="contactLabel">Contact</h3>
+                    <p id="footerPhone">+94 (0) 67 222 2222</p>
+                    <p id="footerLocation">Batticaloa, Sri Lanka</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p id="footerCopyright">&copy; 2026 Brew Bliss Cafe. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Thank You Popup Modal -->
+    <div class="modal" id="thankYouModal">
+        <div class="modal-content">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body">
+                <h3 id="modalTitle">Thank You!</h3>
+                <p id="modalMessage">Your message has been received. We'll get back to you soon!</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Error Popup Modal -->
+    <div class="modal" id="errorModal">
+        <div class="modal-content error">
+            <button class="modal-close" id="errorClose">&times;</button>
+            <div class="modal-body">
+                <h3 id="errorTitle">Validation Error</h3>
+                <p id="errorMessage">Please fill in all fields correctly.</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
